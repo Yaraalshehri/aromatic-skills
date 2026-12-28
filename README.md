@@ -2,7 +2,7 @@
 
 73 Claude skills in one place. Each folder under `skills/` is one skill with its own `SKILL.md` and its original licence file.
 
-> Private repository. Some skills belong to other authors (see below). Keep this repo inside the company.
+> Some skills belong to other authors. Each keeps its original licence (MIT or Apache-2.0), listed below.
 
 ## Install
 
